@@ -100,3 +100,5 @@
 ---
 
 桌宠场景基于 [RedIce007/YIERBUBU](https://github.com/RedIce007/YIERBUBU)。角色、动画和原声归相应权利人所有，仅供个人学习与非商业自用。详见[素材来源与许可说明](https://github.com/Vinevil/StandUp/blob/v2.3.2/NOTICE.md)。
+
+**[许可条款](LICENSE)** · 禁止 Anthropic 及其受控实体使用 Vinevil 有权许可的原创内容，也禁止他人代表它们使用。第三方许可和此前已授予的权利保持不变。

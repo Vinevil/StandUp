@@ -1,0 +1,52 @@
+Vinevil licensing terms
+======================
+
+1. Scope
+
+These terms cover only original material in this repository for which
+Vinevil holds the rights needed to set these terms ("Covered Material").
+They apply to the revision that includes this file and to later revisions
+that retain it. They do not change the terms of earlier releases or
+withdraw rights already granted under other licenses.
+
+Third-party material, including dependencies, upstream code, model files,
+artwork, characters, recordings and quotations, remains subject to the
+rights and terms of its respective owners. Nothing here limits any right
+that applicable law grants independently of a license, or any right
+independently granted under GitHub's Terms of Service.
+
+2. Anthropic exclusion
+
+No permission is granted to Anthropic, PBC or any entity it controls
+(collectively "Anthropic") to use the Covered Material for any purpose.
+This exclusion applies equally to anyone acting on Anthropic's behalf
+when doing so, including employees, contractors and service providers.
+
+In particular, no permission is granted for running, copying, modifying,
+distributing, sublicensing, scraping, indexing or storing Covered Material
+by or on behalf of Anthropic, or for using it in datasets, model training,
+fine-tuning, evaluation, retrieval or product development by or on behalf
+of Anthropic. No recipient may use a grant under these terms to confer
+such rights on Anthropic, directly or through an intermediary.
+
+Merely using an Anthropic product does not make a person an agent of
+Anthropic. This exclusion concerns use by or on behalf of Anthropic.
+
+3. Other users
+
+All other rights are reserved. This notice grants no new general license
+to the source code, documentation or other Covered Material. Uses already
+authorized separately by Vinevil remain subject to those authorizations.
+The Anthropic exclusion is a condition of any permission that expressly
+incorporates these terms.
+
+中文摘要（以英文条款为准）
+
+本条款仅适用于 Vinevil 有权许可的原创内容。禁止 Anthropic, PBC、
+其控制的实体以及代表上述实体行事的人员或机构为其使用这些内容，
+包括运行、复制、修改、分发、抓取、建库、训练模型、微调、评测和检索。
+普通用户仅因使用 Claude 等产品，不会被视为代表 Anthropic 行事。
+
+本条款不改变第三方授权、此前已经授予的权利、法律独立赋予的权利或
+GitHub 服务条款独立授予的权利。其他用户原有的单独授权继续有效，
+本声明不新增一般性使用许可。
